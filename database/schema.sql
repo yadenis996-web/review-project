@@ -1,3 +1,4 @@
+-- task.status NOT NULL needs DEFAULT or set in code. Add FK task.project_id -> project(id).
 CREATE TABLE project (
     id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
     title VARCHAR(255) NOT NULL,
